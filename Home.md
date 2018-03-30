@@ -32,34 +32,35 @@ By Jacques Roy and Mark Sturdevant
 
 # Overview
 
-Two to three sentences about what the code pattern does and uses.
+In this code pattern, a Java program runs as a daemon and will submit events to IBM Db2 Event Store. A Jupyter notebook is used to show how to interact with the event store using Python. An animated matplotlib chart is used to visualize the changing data while the events are streaming.
 
 When the reader has completed this code pattern, they will understand how to:
 
 * Install IBM Db2 Event Store developer edition
-* Interact with Db2 Event Store through a notebook
+* Interact with Db2 Event Store using Python and a Jupyter notebook
 * Use a Java program to insert into IBM Db2 Event Store
 * Query the database while inserts are in progress
-* Use the asynchronous API to insert into a Db2 Event Store table
+* Show live updates with an animated chart
 
 # Flow
 
-![](link to architecture.png)
+![architecture](https://raw.githubusercontent.com/IBM/db2-event-store-taxi-trips/master/doc/source/images/architecture.png)
 
-1. Step 1
-2. Step 2
+1. User runs Jupyter notebook in DSX Local
+2. Notebook connects to Db2 Event Store to analyze live event stream
+3. External Java program sends live events
 
 # Included components
-
-* [title](link): description
+* [IBM Db2 Event Store](https://www.ibm.com/us-en/marketplace/db2-event-store): In-memory database optimized for event-driven data processing and analysis.
+* [IBM Data Science Experience](https://www.ibm.com/bs-en/marketplace/data-science-experience): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
+* [Jupyter Notebook](http://jupyter.org/): An open source web application that allows you to create and share documents that contain live code, equations, visualizations, and explanatory text.
+* [Python](https://www.python.org/): Python is a programming language that lets you work more quickly and integrate your systems more effectively.
+* [Java](https://java.com/): A secure, object-oriented programming language for creating applications.
 
 # Featured technologies
-
-* [title](link): description
-* IBM Db2 Event Store Developer Edition version 1.1.4
-* Apache Spark 2.1
-* Scala 2.11 (one jar file)
-* Java 1.8
+* [Databases](https://en.wikipedia.org/wiki/IBM_Information_Management_System#.22Full_Function.22_databases): Repository for storing and managing collections of data.
+* [Analytics](https://developer.ibm.com/watson/): Analytics delivers the value of data for the enterprise.
+* [Data Science](https://medium.com/ibm-data-science-experience/): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
 
 # Blog
 
