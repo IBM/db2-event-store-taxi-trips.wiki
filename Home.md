@@ -28,7 +28,7 @@ By Jacques Roy and Mark Sturdevant
 
 # Video
 
-* to do
+* https://www.youtube.com/watch?v=7R-Q3bxp2rI
 
 # Overview
 
