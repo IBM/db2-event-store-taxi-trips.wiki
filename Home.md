@@ -64,11 +64,7 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Blog
 
-## Blog Title
-
-## Blog Author
-
-## Blog Content
+* http://developer.ibm.com/code/?p=34800&preview=1&_ppp=17129294b0
 
 # Links
 * [**Ingest and Analyze Streaming Event Data at Scale with IBM Db2 EventStore**](http://www.ibmbigdatahub.com/blog/ingest-and-analyze-streaming-event-data-scale-ibm-eventstore)
