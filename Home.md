@@ -12,7 +12,7 @@ Analytics
 
 # Introduction
 
-Built for anyone interested in doing data analytics on event data while it is streaming, this code pattern uses a Jupyter notebook, Spark SQL and matplotlib to show event statistics while the events are streaming. A Java program streams the data into IBM Db2 Event Store which is optimized for event-driven data processing and analytics.
+Built for anyone interested in doing data analytics on event data while it is streaming, this code pattern uses a Jupyter notebook, Spark SQL and matplotlib to show taxi trip event statistics while the events are streaming. A Java program streams the data into IBM Db2 Event Store which is optimized for event-driven data processing and analytics.
 
 # Author
 
@@ -32,7 +32,7 @@ By Jacques Roy and Mark Sturdevant
 
 # Overview
 
-In this code pattern, a Java program runs as a daemon and will submit events to IBM Db2 Event Store. A Jupyter notebook is used to show how to interact with the event store using Python. An animated matplotlib chart is used to visualize the changing data while the events are streaming.
+In this code pattern, a Java program runs as a daemon and will submit events to IBM Db2 Event Store. A Jupyter notebook is used to show how to interact with the event store using Python. An animated matplotlib chart is used to visualize the changing data while the events are streaming. Taxi trip data is used as the event stream. The average trip duration for each start time is continuously updated. The chart also shows the trip count to help visualize the growing database of taxi trips.
 
 When the reader has completed this code pattern, they will understand how to:
 
