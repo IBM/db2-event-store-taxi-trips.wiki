@@ -34,6 +34,8 @@ By Jacques Roy and Mark Sturdevant
 
 In this code pattern, a Java program runs as a daemon and will submit events to IBM Db2 Event Store. A Jupyter notebook is used to show how to interact with the event store using Python. An animated matplotlib chart is used to visualize the changing data while the events are streaming. Taxi trip data is used as the event stream. The average trip duration for each start time is continuously updated. The chart also shows the trip count to help visualize the growing database of taxi trips.
 
+We chose to use taxi data from a CSV file so that you can easily run this code pattern without signing up for another external data feed, but it should be clear that the code pattern is designed to demonstrate event-driven data processing and analytics that can scale to support massive amounts of data. The code pattern can easily be modified to work with your own event stream. Our data has timestamps to make it easy to see simple statistics on all the data including the latest events. With your own events, you can use the notebook to experiment with charts and show how your events are trending with up-to-the-minute statistics.
+
 When the reader has completed this code pattern, they will understand how to:
 
 * Install IBM Db2 Event Store developer edition
